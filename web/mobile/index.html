@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f5ef">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="拾店地图">
+  <link rel="manifest" href="/mobile/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/mobile/icon.png">
+  <link rel="icon" href="/mobile/icon.png">
+  <link rel="stylesheet" href="/vendor/leaflet.css">
+  <link rel="stylesheet" href="/mobile/app.css">
+  <script type="module" src="/mobile/app.js"></script>
+  <title>拾店地图</title>
+</head>
+<body>
+  <main class="mobile-map" id="map" hidden aria-label="拾店收藏地图">
+    <div class="map-surface" role="region" aria-label="门店分布地图"></div>
+    <header class="map-header">
+      <div class="map-top">
+        <span class="mobile-brand"><span class="brand-icon" aria-hidden="true"></span>拾店</span>
+        <button class="city-title" type="button" data-sheet="cities" aria-haspopup="dialog"><span id="city-name">全部城市</span><span class="caret" aria-hidden="true"></span></button>
+        <button type="button" class="round-button about-button" data-sheet="about" aria-label="安装与账号" aria-haspopup="dialog"><span aria-hidden="true">···</span></button>
+      </div>
+      <div class="source-strip" id="sources" role="group" aria-label="按来源筛选"></div>
+    </header>
+    <p class="map-status" role="status"></p>
+    <section class="map-empty" id="map-empty" hidden>
+      <h2>这里还没有收藏的地点</h2>
+      <p></p>
+      <button type="button" class="secondary" id="empty-reset" hidden>查看全部城市</button>
+    </section>
+    <div class="map-dock">
+      <button type="button" class="result-count" data-sheet="list" aria-haspopup="dialog"><span class="list-icon" aria-hidden="true"></span><span class="map-count">0 家店</span></button>
+      <div class="map-controls" aria-label="地图操作">
+        <button type="button" class="round-button" data-map="out" aria-label="缩小地图">−</button>
+        <button type="button" class="round-button" data-map="in" aria-label="放大地图">+</button>
+        <button type="button" class="round-button fit-button" data-map="fit" aria-label="查看当前筛选的全部点位"><span class="fit-icon" aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <span class="map-attribution">正在加载高德底图…</span>
+  </main>
+  <main class="gate" id="gate">
+    <section class="login-card" aria-labelledby="login-title">
+      <img src="/mobile/icon.png" width="60" height="60" alt="">
+      <h1 id="login-title">拾店地图</h1>
+      <p id="gate-status" role="status">正在连接拾店…</p>
+      <form id="login" hidden>
+        <label for="username">拾店账号</label>
+        <input id="username" name="username" autocomplete="username" autocapitalize="none" maxlength="32" required>
+        <label for="password">密码</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" maxlength="128" required>
+        <button type="submit" class="primary">登录并打开地图</button>
+        <p id="login-error" role="alert" hidden></p>
+      </form>
+      <button type="button" class="secondary" id="retry-connection" hidden>重新连接</button>
+    </section>
+  </main>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-top">
+      <h2 id="sheet-title" tabindex="-1"></h2>
+      <button type="button" class="round-button close-button" data-close aria-label="关闭">×</button>
+    </div>
+    <div class="sheet-content" id="sheet-content"></div>
+  </dialog>
+</body>
+</html>

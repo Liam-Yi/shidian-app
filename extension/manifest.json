@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "拾店 · 收藏同步",
+  "version": "0.4.0",
+  "description": "将抖音和小红书的个人收藏或作者作品同步到拾店。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://localhost/*"
+  ],
+  "action": {
+    "default_title": "拾店 · 同步收藏或作者地点"
+  },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "optional_host_permissions": [
+    "https://www.douyin.com/*",
+    "https://www.xiaohongshu.com/*"
+  ]
+}

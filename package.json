@@ -1,0 +1,21 @@
+{
+  "name": "shidian-poi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server.mjs",
+    "service": "node --disable-warning=ExperimentalWarning scripts/local-service.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs",
+    "extension": "node --env-file-if-exists=.env scripts/pack-extension.mjs"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "opencc-js": "1.4.2",
+    "qrcode": "1.5.4",
+    "undici": "7.30.5"
+  }
+}

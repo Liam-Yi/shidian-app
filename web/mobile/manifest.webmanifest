@@ -1,0 +1,14 @@
+{
+  "id": "/mobile/",
+  "name": "拾店地图",
+  "short_name": "拾店",
+  "lang": "zh-CN",
+  "start_url": "/mobile/",
+  "scope": "/mobile/",
+  "display": "standalone",
+  "background_color": "#f3f5ef",
+  "theme_color": "#f3f5ef",
+  "icons": [
+    { "src": "/mobile/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

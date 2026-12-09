@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>拾店 · 收藏地图</title>
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/vendor/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div id="app"><main class="initial"><span class="brand-pin"></span><p>正在打开拾店…</p></main></div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="delete-import-dialog" class="delete-dialog" aria-labelledby="delete-import-title" aria-describedby="delete-import-details">
+    <form method="dialog">
+      <h2 id="delete-import-title">删除导入任务</h2>
+      <p id="delete-import-summary"></p>
+      <p id="delete-import-details">这批独有的未完成任务会停止。已经找到的门店仍可在地图查看。</p>
+      <p id="delete-import-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="submit" class="button outline" value="cancel" autofocus>取消</button>
+        <button type="submit" class="button delete-confirm" value="delete">删除任务</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

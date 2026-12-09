@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/mobile/app.css">
+  <script type="module" src="/mobile/install.js"></script>
+  <title>安装拾店地图</title>
+</head>
+<body class="install-page">
+  <main class="install-card">
+    <a class="back-link" href="/#map">← 返回拾店地图</a>
+    <img class="install-icon" src="/mobile/icon.png" width="60" height="60" alt="">
+    <h1>把拾店地图装到 iPhone</h1>
+    <p>让 iPhone 和这台 Mac 连到同一个 Wi‑Fi。</p>
+    <div class="install-qr" id="qr" hidden>
+      <img id="qr-image" width="210" height="210" alt="拾店地图安装网址二维码">
+      <a id="qr-url"></a>
+    </div>
+    <p role="status" id="install-status">正在生成二维码…</p>
+    <ol>
+      <li>用 iPhone 相机扫码，在 Safari 打开。</li>
+      <li>使用已有的拾店账号登录。</li>
+      <li>点 Safari 的「分享」→「添加到主屏幕」→「添加」。有「作为网页 App 打开」开关时，保持开启。</li>
+    </ol>
+    <a class="secondary" href="/mobile/">在电脑上预览手机地图</a>
+  </main>
+</body>
+</html>

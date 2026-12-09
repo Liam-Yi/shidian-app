@@ -1,0 +1,11 @@
+.data/
+.env
+.env.*
+!.env.example
+node_modules/
+*.zip
+*.sqlite
+*.sqlite-*
+*.log
+.DS_Store
+__pycache__/

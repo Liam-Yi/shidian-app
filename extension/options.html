@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拾店采集设置</title>
+  <style>
+    body { margin: 0; background: #f5f4ec; color: #182e25; font: 16px/1.55 system-ui, sans-serif }
+    main { max-width: 440px; margin: 10vh auto; padding: 24px }
+    img { width: 44px; height: 44px }
+    h1 { font-size: 28px; margin: 8px 0 20px }
+    label { display: block; font-weight: 650; margin-bottom: 8px }
+    p { color: #47584d }
+    input, button { box-sizing: border-box; min-height: 44px; padding: 8px 12px; font: inherit;
+      border-radius: 8px; border: 1px solid #7d9788; background: #fff; color: inherit }
+    input { width: 132px }
+    button { margin-left: 5px; color: white; background: #1d4938; cursor: pointer }
+    #status { min-height: 1.55em; font-weight: 650 }
+  </style>
+  <script src="options.js" defer></script>
+</head>
+<body>
+  <main>
+    <img src="icon48.png" alt="">
+    <h1>采集设置</h1>
+    <form id="settings">
+      <label for="max-items">每次最多获取</label>
+      <input id="max-items" name="maxItems" type="number" min="1" max="2000" step="1" value="150" required aria-describedby="help"> 条
+      <button type="submit">保存</button>
+      <p id="help">默认 150 条。可设置为 1–2000 条，对下次同步抖音和小红书的收藏、点赞及作者作品生效。</p>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

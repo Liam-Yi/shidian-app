@@ -1,0 +1,438 @@
+{
+  "places": [
+    {
+      "id": "DEMO0P01",
+      "name": "示例·晨间面馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4684,
+      "lat": 31.22125,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·晨间面馆",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P02",
+      "name": "示例·青瓦茶室",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4712,
+      "lat": 31.22125,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·青瓦茶室",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P03",
+      "name": "示例·禾风饭堂",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.474,
+      "lat": 31.22125,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·禾风饭堂",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P04",
+      "name": "示例·小桥甜铺",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4768,
+      "lat": 31.22125,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·小桥甜铺",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P05",
+      "name": "示例·春屿咖啡",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4796,
+      "lat": 31.22125,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·春屿咖啡",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P06",
+      "name": "示例·江畔饺子馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4684,
+      "lat": 31.22675,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·江畔饺子馆",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P07",
+      "name": "示例·栀子烘焙",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4712,
+      "lat": 31.22675,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·栀子烘焙",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P08",
+      "name": "示例·木桌食堂",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.474,
+      "lat": 31.22675,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·木桌食堂",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P09",
+      "name": "示例·一叶素食",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4768,
+      "lat": 31.22675,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·一叶素食",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO0P10",
+      "name": "示例·暮雨小馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "上海市",
+      "district": "黄浦区",
+      "category": "餐饮示例",
+      "lng": 121.4796,
+      "lat": 31.22675,
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "title": "演示笔记 · 上海街巷餐饮",
+          "url": "https://example.invalid/demo/xhs-001",
+          "mention": "示例·暮雨小馆",
+          "evidence": "合成餐厅和坐标，用于测试导入、筛选及门店详情。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P01",
+      "name": "示例·胡同面馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4154,
+      "lat": 39.92425,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·胡同面馆",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P02",
+      "name": "示例·北檐茶馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4182,
+      "lat": 39.92425,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·北檐茶馆",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P03",
+      "name": "示例·小满饭馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.421,
+      "lat": 39.92425,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·小满饭馆",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P04",
+      "name": "示例·青砖点心",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4238,
+      "lat": 39.92425,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·青砖点心",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P05",
+      "name": "示例·庭院咖啡",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4266,
+      "lat": 39.92425,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·庭院咖啡",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P06",
+      "name": "示例·暖炉饺子馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4154,
+      "lat": 39.92975,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·暖炉饺子馆",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P07",
+      "name": "示例·松果烘焙",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4182,
+      "lat": 39.92975,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·松果烘焙",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P08",
+      "name": "示例·栖云食堂",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.421,
+      "lat": 39.92975,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·栖云食堂",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P09",
+      "name": "示例·竹影素食",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4238,
+      "lat": 39.92975,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·竹影素食",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    },
+    {
+      "id": "DEMO1P10",
+      "name": "示例·回廊小馆",
+      "address": "演示坐标，非真实门店地址",
+      "city": "北京市",
+      "district": "东城区",
+      "category": "餐饮示例",
+      "lng": 116.4266,
+      "lat": 39.92975,
+      "sources": [
+        {
+          "platform": "douyin",
+          "title": "演示作品 · 北京社区小馆",
+          "url": "https://example.invalid/demo/dy-001",
+          "mention": "示例·回廊小馆",
+          "evidence": "合成作品和门店，用于测试多个城市地点展示。"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "demo-branch-choice",
+      "state": "review",
+      "name": "示例晨光咖啡",
+      "source": {
+        "platform": "xiaohongshu",
+        "title": "演示笔记 · 两家同名咖啡店",
+        "url": "https://example.invalid/demo/xhs-002",
+        "mention": "示例晨光咖啡",
+        "evidence": "合成分店候选，用于测试调整默认分店。"
+      },
+      "options": [
+        {
+          "id": "DEMOC1",
+          "name": "示例·晨光咖啡（东巷店）",
+          "address": "演示坐标，非真实门店地址",
+          "city": "上海市",
+          "district": "黄浦区",
+          "category": "餐饮示例",
+          "lng": 121.47602,
+          "lat": 31.2267,
+          "sources": [
+            {
+              "platform": "xiaohongshu",
+              "title": "演示笔记 · 两家同名咖啡店",
+              "url": "https://example.invalid/demo/xhs-002",
+              "mention": "示例晨光咖啡",
+              "evidence": "合成分店候选，用于测试调整默认分店。"
+            }
+          ]
+        },
+        {
+          "id": "DEMOC2",
+          "name": "示例·晨光咖啡（西巷店）",
+          "address": "演示坐标，非真实门店地址",
+          "city": "上海市",
+          "district": "黄浦区",
+          "category": "餐饮示例",
+          "lng": 121.46548,
+          "lat": 31.22316,
+          "sources": [
+            {
+              "platform": "xiaohongshu",
+              "title": "演示笔记 · 两家同名咖啡店",
+              "url": "https://example.invalid/demo/xhs-002",
+              "mention": "示例晨光咖啡",
+              "evidence": "合成分店候选，用于测试调整默认分店。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
